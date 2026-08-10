@@ -1,0 +1,12 @@
+{
+  "claim_text": "GenLayer Studionet is a hosted development environment with no local setup required.",
+  "citations": [
+    {
+      "url": "https://docs.genlayer.com/developers/networks",
+      "locator": "Studionet section summary",
+      "excerpt": "Hosted development environment — no local setup required."
+    }
+  ],
+  "support_threshold": 1,
+  "contradiction_threshold": 1
+}
